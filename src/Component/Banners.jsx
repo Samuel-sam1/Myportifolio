@@ -1,5 +1,5 @@
 import React, { useRef } from "react";
-import image from "../assets/sama.jpg";
+import image from "../assets/profilee.JPG";
 import { FaGithub, FaLinkedin, FaMailBulk, FaTiktok, FaTwitter, FaVoicemail, FaWhatsapp } from "react-icons/fa";
 import { TypeAnimation } from "react-type-animation";
 import { motion } from "framer-motion";

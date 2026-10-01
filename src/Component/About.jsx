@@ -1,7 +1,7 @@
 import React from "react";
 import { motion } from "framer-motion";
 import { fadeIn } from "../variants"; 
-import SAM from "../assets/Sam.jpg"
+import SAM from "../assets/sama.jpg"
 import { FaDownload } from "react-icons/fa";
 import { Link } from "react-router-dom";
 const About = () => {

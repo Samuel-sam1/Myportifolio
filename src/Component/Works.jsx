@@ -8,18 +8,32 @@ import Todo from "../assets/todo.jpg"
 
 const works = [
   {
-    title: 'Mini E-commerce Website',
-    description: 'The E-commerce Website is a fully functional, user-friendly platform designed to enable users to browse products, add them to the shopping cart, and complete secure purchases online. The app aims to provide a seamless shopping experience with a modern design, ensuring both customers and merchants can easily interact with the platform.',
-    imageUrl: ecom, 
-    liveUrl: 'https://mini-ecommerce-gray.vercel.app/', 
-    repoUrl: 'https://github.com/DvSamM/Mini-Ecommerce', 
+    title: 'React To-Do App',
+    description: 'The To-Do App is a responsive and intuitive task management application built with React, designed to help users organize their day efficiently. It integrates real-time weather data to provide smart suggestions based on current conditions, enhancing daily planning. The app also includes a lightweight authentication system, allowing users to securely log in and manage their personalized task lists from any device.',
+    imageUrl: Todo,
+    liveUrl: 'https://stodo-bice.vercel.app/',
+    repoUrl: 'https://github.com/Samuel-sam1/ReactTodo-App',
   },
   {
     title: 'Bookit App',
     description: 'The BookIt app serves as a comprehensive platform for users to effortlessly find and book various services tailored to their needs. At its core, the app emphasizes user experience, offering a seamless interface for searching accommodations, dining options, transportation, and activities. (Created by Dev Sam & Dev Exxxl)',
     imageUrl: Bookit, 
-    liveUrl: 'https://bookit-app-topaz.vercel.app/',
-    repoUrl: 'https://github.com/e-xxxxl/BOOKIT_APP',
+    liveUrl: 'https://bookit-remastered.vercel.app/',
+    repoUrl: 'https://github.com/e-xxxxl/BOOKIT-REMASTERED',
+  },
+  {
+    title: 'Quiz App',
+    description: 'The Quiz App is an interactive web application that allows users to test their knowledge on a wide variety of topics. The app provides an engaging and educational experience, featuring multiple quiz categories, a countdown timer for added excitement, and a leaderboard for users to compete against each other.',
+    imageUrl: Quiz,
+    liveUrl: 'https://quizsm.vercel.app/',
+    repoUrl: 'https://github.com/DvSamM/Quiz',
+  },
+  {
+    title: 'Mini E-commerce Website',
+    description: 'The E-commerce Website is a fully functional, user-friendly platform designed to enable users to browse products, add them to the shopping cart, and complete secure purchases online. The app aims to provide a seamless shopping experience with a modern design, ensuring both customers and merchants can easily interact with the platform.',
+    imageUrl: ecom, 
+    liveUrl: 'https://mini-ecommerce-gray.vercel.app/', 
+    repoUrl: 'https://github.com/DvSamM/Mini-Ecommerce', 
   },
   {
     title: 'Weather App',
@@ -33,21 +47,7 @@ const works = [
     description: 'Connect Four is a strategic two-player game that challenges opponents to outsmart each other on a vertical grid. Each player takes turns dropping their colored discs (typically red and yellow) into one of the seven columns, and the disc falls to the lowest available slot in that column. The game combines elements of chance and strategy, making it suitable for players of all ages.',
     imageUrl: Con,
     liveUrl: 'https://con4.vercel.app/',
-    repoUrl: 'https://github.com/DvSamM/Con4',
-  },
-  {
-    title: 'Quiz App',
-    description: 'The Quiz App is an interactive web application that allows users to test their knowledge on a wide variety of topics. The app provides an engaging and educational experience, featuring multiple quiz categories, a countdown timer for added excitement, and a leaderboard for users to compete against each other.',
-    imageUrl: Quiz,
-    liveUrl: 'https://quizsm.vercel.app/',
-    repoUrl: 'https://github.com/DvSamM/Quiz',
-  },
-  {
-    title: 'React To-Do App',
-    description: 'The To-Do App is a responsive and intuitive task management application built with React, designed to help users organize their day efficiently. It integrates real-time weather data to provide smart suggestions based on current conditions, enhancing daily planning. The app also includes a lightweight authentication system, allowing users to securely log in and manage their personalized task lists from any device.',
-    imageUrl: Todo,
-    liveUrl: 'https://stodo-bice.vercel.app/',
-    repoUrl: 'https://github.com/DvSamM/Stodo',
+    repoUrl: 'https://github.com/Samuel-sam1/ConnectFour',
   },
 ];
 
